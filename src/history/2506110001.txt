@@ -1,0 +1,2 @@
+GE001|Yoga Mat|src/img/GE001.jpg|1|2025-06-10|2025-06-17|300000.0
+BA001|Badminton Racket Victor|src/img/BA001.jpg|1|2025-06-11|2025-06-18|1200000.0

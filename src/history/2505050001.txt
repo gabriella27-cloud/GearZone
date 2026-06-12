@@ -1,0 +1,3 @@
+TE003|Tennis Net|src/img/TE003.jpg|2|2025-05-05|2025-05-12|2160000.0
+TE001|Tennis Racket Wilson|src/img/TE001.jpg|5|2025-05-05|2025-05-12|4500000.0
+GE004|Gym Dumbbell|src/img/GE004.jpg|4|2025-05-05|2025-05-12|4320000.0

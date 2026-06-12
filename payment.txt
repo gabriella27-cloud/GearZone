@@ -1,0 +1,7 @@
+GoPay|Pembayaran melalui GoPay|70,130,180
+DANA|Dompet digital DANA|25,135,230
+OVO|Lebih mudah dengan OVO|75,0,130
+ShopeePay|Bayar pakai ShopeePay|238,77,45
+LinkAja|Uang elektronik LinkAja|229,20,26
+Bank Transfer|Transfer via Bank Virtual Account|0,122,255
+Credit Card|Visa, MasterCard, etc.|108,122,137

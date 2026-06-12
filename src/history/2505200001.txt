@@ -1,0 +1,3 @@
+TE004|Tennis Racket Head|src/img/TE004.jpg|4|2025-05-20|2025-05-27|4080000.0
+TE003|Tennis Net|src/img/TE003.jpg|2|2025-05-20|2025-05-27|2160000.0
+BA001|Badminton Racket Victor|src/img/BA001.jpg|3|2025-05-20|2025-05-27|3600000.0

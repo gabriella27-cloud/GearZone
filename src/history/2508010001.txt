@@ -1,0 +1,3 @@
+FO003|Soccer Ball Adidas|src/img/FO003.jpg|4|2025-08-01|2025-08-03|600000.0
+GE002|Weight Plate|src/img/GE002.jpg|3|2025-08-01|2025-08-03|360000.0
+GE003|Gym Resistance Bands|src/img/GE003.jpg|2|2025-08-01|2025-08-08|360000.0

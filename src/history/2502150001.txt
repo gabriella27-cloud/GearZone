@@ -1,0 +1,1 @@
+GO004|Golf Bag Wilson|src/img/GO004.jpg|3|2025-02-15|2025-02-18|7200000.0

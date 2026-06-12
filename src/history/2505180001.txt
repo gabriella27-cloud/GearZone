@@ -1,0 +1,2 @@
+BA001|Badminton Racket Victor|src/img/BA001.jpg|1|2025-05-18|2025-05-22|800000.0
+BA002|Badminton Net|src/img/BA002.jpg|2|2025-05-18|2025-05-22|960000.0

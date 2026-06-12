@@ -1,0 +1,3 @@
+BA002|Badminton Net|src/img/BA002.jpg|2|2025-06-01|2025-06-05|960000.0
+LA002|Professional Billiards Cue Stick Set|src/img/LA002.jpg|3|2025-06-01|2025-06-05|1800000.0
+BA001|Badminton Racket Victor|src/img/BA001.jpg|1|2025-06-01|2025-06-05|800000.0
